@@ -15,7 +15,6 @@
 - [LAB12](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/LAB12)
 - [LAB13](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/LAB13)
 - [Nastavení automatické kontroly chyb v HTML](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode)
-- [jQuery cheatsheet](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/jQuery-tutorial)
 - [Pokyny SP1](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Pokyny-SP1)
 - [Pokyny SP2](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Pokyny-SP2)
 - [Postup pro drag'n' drop na GitHubu pro SP2](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-dragdrop-na-GitHubu-pro-SP2)
