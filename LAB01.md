@@ -8,7 +8,7 @@
 - Ukázky semestrálek
 
 ## Organizační věci
-- Docházka
+- Evidence docházky přes QR kód na začátku cvičení
 - Konzultační hodiny viz https://insis.vse.cz/auth/lide/clovek.pl?id=115569 
 - Konzultace e-mailem
 - Hlavní stránka předmětu viz https://4iz268.github.io
