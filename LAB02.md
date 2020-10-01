@@ -3,6 +3,7 @@ Jak psát webové stránky pomocí HTML5
 
 ## Obsah
 - https://github.com/4iz268/cviceni/tree/master/01-html-uvod/
+- Úvod do HTML
 - Editor + Prohlížeč + Konzole
 - DOCTYPE
 - Tagy vs elementy vs text
@@ -18,6 +19,12 @@ Jak psát webové stránky pomocí HTML5
 - Struktura webu
 - Typy stránek podle obsahu
 
+## Úvod do HTML
+- HyperText Markup Language
+- značkovací jazyk pro tvorbu webových stránek, tj. HTML dokumentů
+- není to programovací jazyk
+- pomocí HTMl "značkujeme" obsah stránky, dáváme mu význam a vytváříme jeho strukturu.
+
 ## Editor + Prohlížeč + Konzole
 - otevřete si editor a prohlížeč vedle sebe, abyste viděli náhled vaší stránky
 - v konzoli prohlížeče lze sledovat stav renderování vaší stránky
@@ -25,12 +32,9 @@ Jak psát webové stránky pomocí HTML5
 ## První HTML soubor
 - vytvořte si prázdný adresář
 - tento adresář otevřete ve VS Code
-- v něm si vytvořte soubor `index.html` 
-- zobrazení přípony souboru ve Windows si nastavte v nastavení složek
-
-![image](https://user-images.githubusercontent.com/20724910/94862608-83740d80-0439-11eb-9e15-8cd7479ff64e.png)
-
-
+- v něm si vytvořte soubor `index.html` (HTML soubor má příponu `.html`, zobrazení přípony souboru ve Windows si nastavte v nastavení složek)
+- `index.html` soubor bude naším homepage
+- tento soubor otevřeme v prohlížeči
 
 ## DOCTYPE
 - deklarace typu dokumentu a říká, jaký Document Type Definition (DTD) se má používat v dané stránce
