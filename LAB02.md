@@ -132,11 +132,11 @@ Jak psát webové stránky pomocí HTML5
 
 ## Blokový vs inline tag - defaultní chování
 - Blokový tag zabírá celou šířku stránky / řádku
-- začne na novém rádku
+- začne na novém řádku
 ```html
 <h1>, <h2>, <div>, <p>
 ```
-- Inline tag zabírá jen potřebnou šířku, používá se pro značení v rámci rádku
+- Inline tag zabírá jen potřebnou šířku, používá se pro značení v rámci řádku
 - pokračuje na stejném řádku
 ```html
 <strong>, <em>, <a>, <img>
