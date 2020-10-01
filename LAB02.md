@@ -22,6 +22,15 @@ Jak psát webové stránky pomocí HTML5
 - otevřete si editor a prohlížeč vedle sebe, abyste viděli náhled vaší stránky
 - v konzoli prohlížeče lze sledovat stav renderování vaší stránky
 
+## První HTML soubor
+- vytvořte si prázdný adresář
+- tento adresář otevřete ve VS Code
+- v něm si vytvořte soubor `index.html` 
+- zobrazení přípony souboru ve Windows si nastavte v nastavení složek
+![image](https://user-images.githubusercontent.com/20724910/94862608-83740d80-0439-11eb-9e15-8cd7479ff64e.png)
+
+
+
 ## DOCTYPE
 - deklarace typu dokumentu a říká, jaký Document Type Definition (DTD) se má používat v dané stránce
 - DTD obsahuje popis syntaxe a výčet validních tagů
