@@ -176,6 +176,9 @@ Jak psát webové stránky pomocí HTML5
 <a href="/~xname/products.html">Odkaz stránku products.html v domovském adresáři</a>
 <a href="/~xname/posts/2020-09-27.html">Odkaz stránku 2020-09-27.html v adresáři post, který je pod domovským adresářem</a>
 <a href="2020-09-26.html">Odkaz stránku 2020-09-26.html ve stejném adresáři, ve kterém se nachází současná stránka</a>
+<a href="./2020-09-26.html">Odkaz stránku 2020-09-26.html ve stejném adresáři, ve kterém se nachází současná stránka</a>
+<a href="../2020-09-26.html">Odkaz stránku 2020-09-26.html v nadřazeném adresáři</a>
+<a href="../../2020-09-26.html">Odkaz stránku 2020-09-26.html v adresáři, který se nachází o dva stupně vejš</a>
 ```
 
 ## Struktura webu
