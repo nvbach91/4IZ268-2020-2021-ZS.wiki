@@ -127,6 +127,12 @@ Jak psát webové stránky pomocí HTML5
 <blockquote>-- blok citace
 <cite>      -- inline citace
 <abbr>      -- vysvětlivka
+<form>      -- formulář
+<input>     -- textové pole
+<label>     -- název
+<button>    -- tlačítko
+<select>    -- výběr
+<option>    -- možnost ve výběru
 
 ...
 ```
