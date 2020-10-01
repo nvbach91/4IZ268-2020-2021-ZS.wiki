@@ -27,6 +27,7 @@ Jak psát webové stránky pomocí HTML5
 - tento adresář otevřete ve VS Code
 - v něm si vytvořte soubor `index.html` 
 - zobrazení přípony souboru ve Windows si nastavte v nastavení složek
+
 ![image](https://user-images.githubusercontent.com/20724910/94862608-83740d80-0439-11eb-9e15-8cd7479ff64e.png)
 
 
