@@ -243,7 +243,7 @@ Jak psát webové stránky pomocí HTML5
 - používejte pouze HTML5, bez CSS, bez JS!
 
 ### Napište HTML5 tahák v souboru **cheatsheet.html**
-- stránka ke jsou použity následující tagy a atributy - nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod...
+- stránka, kde jsou použity různé tagy a atributy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod...
 - jako plnící text lze použít lorem ipsum
 
 ### Napište stránku obsahující články blogu v souboru **blog.html**
