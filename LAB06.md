@@ -139,7 +139,7 @@ body {
 - Vektorová grafika 2D, standard SVG 1.1 - matematické základy!
 - Standardní formát v XML 1.0 - **lze editovat jako text**
 - Snadná **animace**
-- Doporučený editor: **[svg-edit](https://svg-edit.github.io/svgedit/releases/svg-edit-2.8.1/svg-editor.html)**, **Inkscape**, **Corel Draw**, **AI**, **Sketch**
+- Doporučený editor: **[svg-edit](https://svg-edit.github.io/svgedit/)**, **Inkscape**, **Corel Draw**, **AI**, **Sketch**
 - Vytváří tvary jako kruh, obdélník i složitější věci
   - Nelze použít pro fotografie (tam je rastr - pixely)
 - Pro ilustrace - **logo**, **ikony**, ...
