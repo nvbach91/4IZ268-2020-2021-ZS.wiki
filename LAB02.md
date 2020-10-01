@@ -171,10 +171,11 @@ Jak psát webové stránky pomocí HTML5
 <a href="//www.google.com" target="_blank">Odkaz na google.com bez specifikace protokolu</a>
 
 <a href="/~xname/">Odkaz domovskou stránku</a>
+<a href="/~xname/index.html">Odkaz domovskou stránku</a>
 <a href="/~xname/contact.html">Odkaz stránku contact.html v domovském adresáři</a>
 <a href="/~xname/products.html">Odkaz stránku products.html v domovském adresáři</a>
-<a href="/~xname/posts/2020-09-27.html">Odkaz stránku 2020-09-27.html v adresáři post</a>
-<a href="2020-09-26.html">Odkaz stránku 2020-09-26.html ve stejném adresáři, ve kterém se nachází současné stránka</a>
+<a href="/~xname/posts/2020-09-27.html">Odkaz stránku 2020-09-27.html v adresáři post, který je pod domovským adresářem</a>
+<a href="2020-09-26.html">Odkaz stránku 2020-09-26.html ve stejném adresáři, ve kterém se nachází současná stránka</a>
 ```
 
 ## Struktura webu
@@ -243,7 +244,7 @@ Jak psát webové stránky pomocí HTML5
 - používejte pouze HTML5, bez CSS, bez JS!
 
 ### Napište HTML5 tahák v souboru **cheatsheet.html**
-- stránka, kde jsou použity různé tagy a atributy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod...
+- stránka, kde jsou použity různé tagy a atributy: nadpisy různých úrovní, paragrafy, odkazy, zvýraznění, apod..., viz https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/LAB02#html5-tagy
 - jako plnící text lze použít lorem ipsum
 
 ### Napište stránku obsahující články blogu v souboru **blog.html**
