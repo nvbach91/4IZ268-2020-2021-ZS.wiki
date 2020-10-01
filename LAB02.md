@@ -233,8 +233,8 @@ Jak psát webové stránky pomocí HTML5
 
 
 ## Domácí úkol
-- Termín odevzdání **Čt 03.10.2020 23:59:59** 
-- nahrát na server eso.vse.cz tak, aby byly dostupný jako
+- Termín odevzdání **Čt 08.10.2020 23:59:59** 
+- nahrát na server eso.vse.cz tak, aby byly dostupné pod odkazy
   - https://eso.vse.cz/~xname/cv02/index.html
   - https://eso.vse.cz/~xname/cv02/cheatsheet.html
   - https://eso.vse.cz/~xname/cv02/blog.html
@@ -251,7 +251,6 @@ Jak psát webové stránky pomocí HTML5
 - jako plnící text lze použít lorem ipsum
 
 ### Napište životopis nějaké známé osobnosti v souboru **resume.html**
-- pro inspiraci např. Václav Zeman, Andrej Babiš, Donald Trump, ...
 
 ### Vytvořte domovskou stránku v souboru **index.html** včetně navigačních odkazů
 - zde bude navigace s odkazy na všechny 4 vytvořené stránky 
