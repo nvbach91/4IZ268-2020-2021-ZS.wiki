@@ -36,11 +36,11 @@ Jak psát webové stránky pomocí HTML5
 - elementy mohou mít vnořené elementy - pokud jde o párový tag
 
 ## Párový vs nepárový tag
-- párový tag má vždy dvě části: začínající tag a končící tag
+- párový tag má vždy dvě části: začínající tag a ukončovací tag
 ```html
 <tag></tag>
 ```
-- nepárový tag má pouze první část - do nich nelze psát další tagy nebo text
+- nepárový tag má pouze první část - do nich nelze vnořit další tagy nebo text
 ```html
 <!-- první způsob -->
 <tag> 
@@ -48,7 +48,7 @@ Jak psát webové stránky pomocí HTML5
 <!-- druhý způsob --> 
 <tag/>
 
-<!-- používejte vždy jen jeden způsob v rámci dané stránky a pokud možno v rámci celého vašeho webu! -->
+<!-- buďte konzistentní a používejte vždy pouze jeden způsob v rámci dané stránky a pokud možno v rámci celého vašeho webu! -->
 ```
 
 ## Komentář
@@ -141,12 +141,13 @@ Jak psát webové stránky pomocí HTML5
 ```html
 <strong>, <em>, <a>, <img>
 ```
+- Ověřte si v konzoli (Chrome) F12
 
 ## Zobrazení zdrojového kódu stránky v prohlížeči
-- F12, záložka Source
+- (Chrome) F12, záložka Source
 
 ## Zobrazení objektového modelu stránky v prohlížeči
-- F12, záložka Elements
+- (Chrome) F12, záložka Elements
 
 ## Sémantické tagy
 - názvy těchto tagů nesou význam a tím dává obsahu význam
