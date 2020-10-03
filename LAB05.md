@@ -156,7 +156,7 @@
 - Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkazy (doplňte tam svůj xname) + zazipovat a poslat na nguv03@vse.cz:
   - https://eso.vse.cz/~xname/cv05/homework/task-grid.html
   - https://eso.vse.cz/~xname/cv05/homework/task-page-layout.html
-- Termín do 22.10.2020 23:59:59
+- Termín do 29.10.2020 23:59:59
 
 
 
