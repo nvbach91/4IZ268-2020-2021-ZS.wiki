@@ -150,6 +150,10 @@ Jak psát webové stránky pomocí HTML5
 </html>
 ```
 
+## Stromová struktura HTML
+![image](https://user-images.githubusercontent.com/20724910/94988485-cb944c80-056d-11eb-82fc-56d87ffb2d2d.png)
+
+
 ## Blokový vs inline tag - defaultní chování
 - Blokový tag zabírá celou šířku stránky / řádku
 - začne na novém řádku
