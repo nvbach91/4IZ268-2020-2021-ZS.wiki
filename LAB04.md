@@ -139,12 +139,12 @@ selektor {
 
 ## Domácí úkol
 - Termín odevzdání Čt 22.10.2020 23:59:59
-- nahrát na server eso.vse.cz tak, aby byly dostupný jako https://eso.vse.cz/~xname/cv04/homework/
+- nahrát na server eso.vse.cz tak, aby byl dostupný jako https://eso.vse.cz/~xname/cv04/homework/
 - zazipovat a poslat na email nguv03@vse.cz včetně uvedení zmíněného odkazu
 - používejte pouze HTML5 a CSS, bez JS!
 
 ### Zadání domácího úkolu
-- nastylujte následující HTML dokument tak, abyste splnili všechny dílčí požadavky, které jsou v něm uvedené.
+- nastylujte následující HTML dokument tak, abyste byly splněny všechny dílčí požadavky, které jsou v něm uvedené.
   - HTML dokument: https://github.com/nvbach91/4IZ268-2020-2021-ZS/blob/master/www/nguv03/cv04x/task.html
   - náhled řešení: https://github.com/nvbach91/4IZ268-2020-2021-ZS/blob/master/www/nguv03/cv04x/solution.png
 
