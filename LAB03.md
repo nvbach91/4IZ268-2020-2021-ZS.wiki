@@ -158,7 +158,6 @@ cv03
 
 
 ## Další HTML5 tagy
-- seznamy, tabulky, obrázky, formuláře, iframe, ...
 - https://github.com/4iz268/cviceni/tree/master/02-html-pokracovani/
 
 ## Validace stránek a oprava chyb
