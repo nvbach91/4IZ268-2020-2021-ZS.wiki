@@ -39,7 +39,7 @@ Jak psát webové stránky pomocí HTML5
     - tím se spustí lokální server a otevře se vám prohlížeč na adrese http://localhost:5500/...
     - první část URL cesty představuje kořenový adresář ve VSCode
     - pro zastavení serveru vyberte `Stop Live Server`
-- **SFTP** - VSCode Plugin, automatická sychronizace souborů mezi lokální složkou a vzdálenou složkou - **už nemusíte používat WinSCP**
+- **SFTP** (dobrovolně) - VSCode Plugin, automatická sychronizace souborů mezi lokální složkou a vzdálenou složkou - **už nemusíte používat WinSCP/Filezilla**
   - Ve VSCode si nainstalujte tento plugin
   - Nastavení:
     - `Ctrl + Shift + P`, napsat `SFTP: Config` a vybrat
