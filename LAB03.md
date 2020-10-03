@@ -187,7 +187,7 @@ cv03
 ## Atribut `id` a `class`
 - konvence
   - používat smysluplné anglické pojmy, tj. ne `id="x-1"`, `id="x-2"`
-  - oddělit slova pomocí pomlčky, např. `id="remote-control"`, `class="sale-item"`
+  - oddělit slova pomocí pomlčky, např. `id="remote-control"`, `class="sale-item"`, pro atribut `name` použít camelCase, např. `name="justAnotherAttribute"`
 - hodnota atributu `id` je unikátní v rámci dokumentu - nesmí se opakovat na více místech
 - hodnota atributu `class` lze opakovat - určuje název pro referenci v CSS
 ```html
