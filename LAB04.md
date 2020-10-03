@@ -138,7 +138,7 @@ selektor {
   - Stavy elementů: visited, hover, focus, ...
 
 ## Domácí úkol
-- Termín odevzdání Čt 15.10.2020 23:59:59
+- Termín odevzdání Čt 22.10.2020 23:59:59
 - nahrát na server eso.vse.cz tak, aby byly dostupný jako https://eso.vse.cz/~xname/cv04/homework/
 - zazipovat a poslat na email nguv03@vse.cz včetně uvedení zmíněného odkazu
 - používejte pouze HTML5 a CSS, bez JS!
