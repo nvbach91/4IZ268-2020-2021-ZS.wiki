@@ -167,6 +167,9 @@ Jak psát webové stránky pomocí HTML5
 ```
 - Ověřte si v konzoli (Chrome) F12
 
+![image](https://user-images.githubusercontent.com/20724910/95195233-8e7ec300-07d6-11eb-9219-e3d1a839c7a8.png)
+
+
 ## Zobrazení zdrojového kódu stránky v prohlížeči
 - (Chrome) F12, záložka Source
 
@@ -234,7 +237,7 @@ Jak psát webové stránky pomocí HTML5
 
 
 ## Metadata
-- slouží k uvedení meta informací pro stroje 
+- data o datech, data popisující o čem je stránka
 - nebudou nijak zobrazeny na stránce
 - příklad metadat: autor, klíčová slova, popis, verze
 - v hlavičce napíšeme tag `<meta>` do tagu `<head>`
