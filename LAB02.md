@@ -239,8 +239,8 @@ Jak psát webové stránky pomocí HTML5
 ## Metadata
 - data o datech, data popisující o čem je stránka
 - nebudou nijak zobrazeny na stránce
-- příklad metadat: autor, klíčová slova, popis, verze
-- v hlavičce napíšeme tag `<meta>` do tagu `<head>`
+- typy metadat: autor, klíčová slova, popis, verze
+- do tagu `<head>` napíšeme tag `<meta>` 
 - atributy: 
   - `name` - "description", "keywords"
   - `content` - hodnota 
