@@ -270,7 +270,7 @@ Jak psát webové stránky pomocí HTML5
   - ~~https://eso.vse.cz/~xname/cv02/cheatsheet.html~~
   - ~~https://eso.vse.cz/~xname/cv02/blog.html~~
   - ~~https://eso.vse.cz/~xname/cv02/resume.html~~
-- zazipovat a poslat na email nguv03@vse.cz ~~včetně uvedení odkazů na váš web~~
+- zazipovat a poslat na email nguv03@vse.cz, do předmětu napsat: **4IZ268 Domácí úkol** ~~včetně uvedení odkazů na váš web~~
 - používejte pouze HTML5, bez CSS, bez JS!
 
 ### Napište HTML5 tahák v souboru **cheatsheet.html**
