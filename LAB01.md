@@ -12,7 +12,7 @@
 - Konzultační hodiny viz https://insis.vse.cz/auth/lide/clovek.pl?id=115569 
 - Konzultace e-mailem
 - Hlavní stránka předmětu viz https://4iz268.github.io
-- Samostudium podle https://github.com/4iz268/cviceni/ + materiály ze cvičení v tomto repozitáři (wiki)
+- Samostudium podle https://github.com/4iz268/cviceni/ + materiály ze cvičení v tomto repozitáři (wiki, zápisky ze cvičení, zadání DÚ)
 
 ## Požadavky předmětu viz http://4iz268.github.io
 - Hodnocení: max. 100 bodů, min. 60 bodů, standardní bodová škála
