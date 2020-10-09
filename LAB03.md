@@ -2,6 +2,7 @@
 Jak psát webové stránky pomocí HTML5
 
 ## Obsah
+- Domácí úkoly - oprava
 - Doporučená struktura složek na cvičeních
 - Nastavení lokálního serveru pro usnadnění vývoje
 - Nastavení automatické sychronizace lokální složky se složkou na serveru eso.vse.cz
@@ -15,6 +16,44 @@ Jak psát webové stránky pomocí HTML5
 - Atributy `id`, `class`
 - Navigační odkaz v rámci stránky
 - E-mailový odkaz pomocí tagu `a`
+
+## Domácí úkoly - oprava
+- Zastaralé tagy (center, font)
+- Zastaralá atributy (border, align)
+- Struktura tagů v tabulce, chybí thead, tbody...
+- Indentace kódu, pouze a jen při vnoření, viz stromová struktura v LAB02, dodržet konzistenci indentace
+- Vnoření tagů: omezení (ul, li)
+- Každá stránka musí mít jeden h1 nadpis, a pouze jeden
+- Párový tag, chybí začínající / ukončovací část
+- Nepoužívat inline CSS
+- Názvy tagů vždy malými písmeny!
+- Chybějící hodnota v tagu `title`
+- Tag `b`, `i`, `u` nepoužívat, používat `strong`, `em`, CSS
+- Chybějící atribut `alt`
+- `<article><p></article></p>` ...
+- nadpis uvnitř paragrafu??
+- v `section` je nutné mít nadpis
+- na některé speciální znaky je potřeba použít tzv. HTML entita
+- mezery mezi deklarace atributů
+- `target="_blank"`
+- názvy souborů malýmmi písmeny, slova oddělit pomlčkou
+- chybí tag `html`
+- `<!DOCTYPE html>`, někdy úplně chybí, někdy špatná syntaxe
+- `hr` není párový tag
+- `data:image...` není odkaz na obrázek
+- zapomeňte na tag `<style>`
+- `tr` mimo `table` ??
+- číst zadání - 4 stránky, ne 1
+- do `head` nepatří věci, které se mají na stránce zobrazovat
+- zapomeňte na atribut `style`
+- povolené/nepovolené atributy v tagu
+- `br` v seznamu?
+- psaní atributů, bez mezer
+- horizontální čára = tag `hr`
+- hodnota atributu `width` je pouze číslo, bez jednotky
+- hodnota atributů `id` a `class` vždy v angličtině
+- nekopírujte něco, čemu nerozumíte, a když už něco kopírujete, přečtěte si to
+- to že to nějak funguje neznamená že je to dobře
 
 ## Doporučená struktura složek na cvičeních i na serveru eso
 ```
@@ -39,27 +78,7 @@ Jak psát webové stránky pomocí HTML5
     - tím se spustí lokální server a otevře se vám prohlížeč na adrese http://localhost:5500/...
     - první část URL cesty představuje kořenový adresář ve VSCode
     - pro zastavení serveru vyberte `Stop Live Server`
-- **SFTP** (dobrovolně) - VSCode Plugin, automatická sychronizace souborů mezi lokální složkou a vzdálenou složkou - **už nemusíte používat WinSCP/Filezilla**
-  - Ve VSCode si nainstalujte tento plugin
-  - Nastavení:
-    - `Ctrl + Shift + P`, napsat `SFTP: Config` a vybrat
-    - vložit konfigurace uvedené dole: (nezapomeňte doplnit své přihlašovací údaje - xname, heslo do insisu) - tím se vám vytvoří složka  `.vscode` - **tuto složku nemazat ani nikam nenahrávat**, protože obsahuje citlivé informace jako je vaše heslo!!!
-    - pro jednorázovou synchronizaci stávajících složek: `Ctrl + Shift + P`, napsat `SFTP: Synch Local -> Remote` a vybrat
-    - veškeré nové soubory se od teď budou automaticky nahrávat na server eso do vaší složky - **zkontrolujte**
-    - a veškeré budoucí změny v souborech se automaticky propagují na server eso ve vaší složce - **zkontrolujte**
-```json
-{
-    "name": "eso.vse.cz server",
-    "host": "eso.vse.cz",
-    "protocol": "sftp",
-    "port": 22,
-    "username": "xname",
-    "password": "heslo_do_insisu",
-    "remotePath": "/home/httpd/html/users/xname/",
-    "uploadOnSave": true,
-    "ignore": [".vscode", ".git", ".DS_Store", "node_modules"]
-}
-```
+
 ## Automatické formátování zdrojáku HTML ve VSCode
 - `Alt + Shift + F` nebo pravý klik + vybrat `Format Document`
 - Pro formátování CSS je potřeba si nainstalovat plugin `CSS formatter v1.0.1`
