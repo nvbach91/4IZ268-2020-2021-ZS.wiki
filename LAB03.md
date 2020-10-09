@@ -66,7 +66,7 @@ Jak psát webové stránky pomocí HTML5
 ```
 ![image](https://user-images.githubusercontent.com/20724910/65815998-d861c000-e1f6-11e9-9ff7-32cef85ac232.png)
 
-## Nastavení lokálního serveru a automatické synchronizace pro usnadnění vývoje
+## Nastavení lokálního serveru pro usnadnění vývoje
 - Instalace pluginů ve VSCode:
 
 ![image](https://user-images.githubusercontent.com/20724910/65823070-9e70d800-e24f-11e9-9f8d-8c1c0f39788e.png)
@@ -82,6 +82,9 @@ Jak psát webové stránky pomocí HTML5
 ## Automatické formátování zdrojáku HTML ve VSCode
 - `Alt + Shift + F` nebo pravý klik + vybrat `Format Document`
 - Pro formátování CSS je potřeba si nainstalovat plugin `CSS formatter v1.0.1`
+
+## Kontrola chyb při psaní HTML
+- https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
 
 ## Jak na hezčí odkazy (bez přípony .html)
 - Vytvoříme složku (s požadovaným názvem stránky) a do ní dáme soubor `index.html` - všude!
