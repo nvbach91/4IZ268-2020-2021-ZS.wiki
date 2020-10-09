@@ -242,3 +242,12 @@ cv03
 <a href="mailto:nguv03@vse.cz?subject=Hello%20Jim&body=Greetings">Email me!</a>
 ```
 
+## Domácí úkol
+- Úkoly z předchozího cvičení opravte podle zjištěných chyb (seznam chyb nahoře) a nechte zvalidovat pomocí VSCode Pluginu 
+  - Návod [zde](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode)
+- Úkoly nahrajte na server eso tak, aby byly dostupné pod odkazy:
+  - https://eso.vse.cz/~xname/cv03/index.html
+  - https://eso.vse.cz/~xname/cv03/cheatsheet.html
+  - https://eso.vse.cz/~xname/cv03/blog.html
+  - https://eso.vse.cz/~xname/cv03/resume.html
+- Tyto odkazy napište do https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues/2
