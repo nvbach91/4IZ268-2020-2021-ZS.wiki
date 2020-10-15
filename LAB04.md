@@ -144,7 +144,7 @@ selektor {
 
 ### Zadání domácího úkolu
 - přesuňte úkol z cvičení 3 do složky `cv03` na serveru eso
-- nastylujte následující HTML dokument tak, aby byly splněny všechny dílčí požadavky, které jsou v něm uvedené + používejte pouze `class` selektory a kombinujte je, kde to dává smysl.
+- nastylujte následující HTML dokument tak, aby byly splněny všechny dílčí požadavky, které jsou v něm uvedené + používejte `class` selektory a kombinujte je, kde to dává smysl.
   - HTML dokument: https://github.com/nvbach91/4IZ268-2020-2021-ZS/blob/master/www/nguv03/cv04x/task.html
   - náhled řešení: https://github.com/nvbach91/4IZ268-2020-2021-ZS/blob/master/www/nguv03/cv04x/solution.png
 - nahrát na server eso.vse.cz tak, aby byl dostupný jako https://eso.vse.cz/~xname/cv04/hw04/ <-- pozor bez `.html`
