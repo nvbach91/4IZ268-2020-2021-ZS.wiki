@@ -251,3 +251,4 @@ cv03
   - https://eso.vse.cz/~xname/cv03/blog.html
   - https://eso.vse.cz/~xname/cv03/resume.html
 - Tyto odkazy napište do https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues/2
+- Termín odevzdání Čt 15.10.2020 23:59:59
