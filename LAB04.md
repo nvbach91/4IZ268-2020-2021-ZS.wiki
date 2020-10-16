@@ -148,6 +148,7 @@ selektor {
   - HTML dokument: https://github.com/nvbach91/4IZ268-2020-2021-ZS/blob/master/www/nguv03/cv04x/task.html
   - náhled řešení: https://github.com/nvbach91/4IZ268-2020-2021-ZS/blob/master/www/nguv03/cv04x/solution.png
 - nahrát na server eso.vse.cz tak, aby byl dostupný jako https://eso.vse.cz/~xname/cv04/hw04/ <-- pozor bez `.html`
+- Odkaz napište do k tomu vyhrazehéno vlákna v Issues
 
 ## Pokračování příště:
 - transition, 
