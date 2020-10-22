@@ -153,10 +153,10 @@
 - Blog layout wide a narrow je jedna stránka, rozložení se mění podle změny velikosti okna.
 - Výchozí HTML + CSS podklad najdete zde:
   - https://github.com/nvbach91/4IZ268-2020-2021-ZS/tree/master/www/nguv03/cv05x/layouts
-- Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkazy (doplňte tam svůj xname) + zazipovat a poslat na nguv03@vse.cz:
+- Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkazy (doplňte tam svůj xname) + zapište je do k tomu vyhrazeného vlákna v Issues:
   - https://eso.vse.cz/~xname/cv05/homework/task-grid.html
   - https://eso.vse.cz/~xname/cv05/homework/task-page-layout.html
-- Termín do 29.10.2020 23:59:59
+- Termín do **29.10.2020 23:59:59**
 
 
 
