@@ -136,6 +136,8 @@
 }
 ...
 ```
+- media query se skládá z klíčového slova `@media` a podmínek, za které má platit CSS pravidla, které se v něm nachází. Např. podmínky jsou `screen` - na obrazovce, a `(min-width: 1024px)` - minimální šířka okna je 1024px, tak všechny pravidla, která se v tomto media query nachází, platí pouze když je uživatel na obrazovce s šírkou okna 1024px a více.
+- pomocí pravidel v media query a kaskádovosti CSS lze postupně přepisovat styly pro určité rozměry okna.
 - často použité CSS vlastnosti
   - float + clear | flexbox | grid
   - media query
@@ -159,7 +161,7 @@
 - Termín do **29.10.2020 23:59:59**
 
 ## Zadání SP1
-- pomalu se začněte věnovat návrhu semestrální práce
+- pomalu se začněte věnovat návrhu semestrální práce. termín je do **01.11.2020**
 - Pokyny viz: https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Pokyny-SP1
 
 
