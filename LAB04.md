@@ -126,7 +126,7 @@ selektor {
 
 ## Cvičení
 - Vyzkoušejte uvedené CSS vlastnosti na následujícím HTML dokumentu
-  - https://github.com/nvbach91/4IZ268-2020-2021-ZS/blob/master/www/nguv03/cv04x/pokemon.html
+  - https://github.com/nvbach91/4IZ268-2020-2021-ZS/blob/master/www/nguv03/cv04x/pokemons.html
   - Barva textu (color)
   - Typ a velikost písma (font-family, font-weight, font-style, font-size, ...)
   - Odřádkování (line-height)
