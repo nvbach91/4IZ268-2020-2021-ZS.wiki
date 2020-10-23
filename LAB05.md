@@ -158,6 +158,8 @@
   - https://eso.vse.cz/~xname/cv05/homework/task-page-layout.html
 - Termín do **29.10.2020 23:59:59**
 
-
+## Zadání SP1
+- pomalu se začněte věnovat návrhu semestrální práce
+- Pokyny viz: https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Pokyny-SP1
 
 
