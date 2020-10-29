@@ -1,6 +1,6 @@
 # Vývoj webových aplikací - JavaScript
 
-## Postřehy z opravy domácího úkolu č. 5 (JavaScript)
+## Oprava domácího úkolu (JavaScript)
 - Pokud byste chtěli dostat nějakou hodnotu současného datumu, lze využít `new Date()`
 - new Date().getFullYear()
 - použít jen jeden z následujících 2 způsobů deklarace funkce
