@@ -12,16 +12,11 @@
 
 ## Retrospekt
 - Body za semester zkontrolovat v Attendance při hlášení docházky, v InSIS se body objeví až na konci semestru
-- Přečíst si zadání
-- Formátování kódu - použijte automatický formátovač `Ctrl+Alt+F`, viz 3. cvičení
+- Formátování kódu - použijte automatický formátovač `Ctrl+Alt+F` + pluginy
 - Opakování stejné vlastnosti se stejnou hodnotou
-- Nahrát na server eso + v mailu napsat odkazy
-- `class` místo `id`
-- Názvy tříd, id v angličtině se srozumitelným významem
-- Příliš velká specifičnost se nevyplatí - čím méně specifické tím líp - ale ne za každou cenu, tj. ne dávat všecho do selektoru `*`
-- Seskupení hodnot v některých vlastnostech: padding, margin, border, ...
-- Úkoly posílat co nejdřív kvůlli feedback a opravu - nenechat na poslední chvíli
-- Opravit podle připomínek
+- Názvy tříd, id v angličtině, pojmenovat podle toho, co element obsahuje/je
+- Příliš velká specifičnost se nevyplatí - čím méně specifické tím lépe - ale ne za každou cenu, tj. ne dávat všecho do selektoru `*`
+- Seskupení hodnot v některých vlastnostech: `padding`, `margin`, `border`, ...
 
 
 ## CSS transition, transform, filter
