@@ -133,10 +133,10 @@ body {
 - https://github.com/4iz268/cviceni/tree/master/06-svg/
 - Vektorová grafika 2D, standard SVG 1.1 - matematické základy!
 - Standardní formát v XML 1.0 - **lze editovat jako text**
-- Snadná **animace**
+- "Snadná" **animace**
 - Doporučený editor: **[svg-edit](https://svg-edit.github.io/svgedit/)**, **Inkscape**, **Corel Draw**, **AI**, **Sketch**
 - Vytváří tvary jako kruh, obdélník i složitější věci
-  - Nelze použít pro fotografie (tam je rastr - pixely)
+  - Nelze použít pro fotografie (tam je rastr/pixely)
 - Pro ilustrace - **logo**, **ikony**, ...
 - **Škáluje do nekonečna**, flexibilní, dynamický, čistý, responzivní
 - Lze **manipulovat pomocí CSS** v případě inline SVG (dát tomu class)
@@ -158,9 +158,9 @@ body {
     - https://www.w3schools.com/icons/fontawesome_icons_intro.asp
   - Při hoveru na položku v levém menu se barva tlačítka změní na zelenou - použijte kombinaci transition + :hover
   - Jestli se vám něco nedaří nastylovat, zeptejte se.
-- Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkaz (doplnit xname) + zazipovat a poslat na nguv03@vse.cz:
+- Vypracovaný úkol nahrajte na server eso aby stránky byly dostupné přes následující odkaz (doplnit xname) + napište odkaz do určeného vlákna v Issues:
   - https://eso.vse.cz/~xname/cv06/homework/task-dashboard.html
-- Termín do 05.11.2020 23:59:59
+- Termín do **05.11.2020 23:59:59**
 
 
 ## POZOR - pokyny pro odevzdání SP1 
