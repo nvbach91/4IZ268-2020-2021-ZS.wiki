@@ -53,3 +53,11 @@ tj. min. 13b, 13b a 20b
 - Username: xname do InSIS
 - Password: heslo do InSIS
 
+## Otázky a odpovědi na GitHub Issues
+- https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues
+- Slouží jako fórum/FAQ s informacemi ohledně úkolů, semestrálek, organizačních věcí předmětu, apod. kde si můžete najít odpovědi na otázky, které již byly zodpovězeny - používejte vyhledávání, případně si zakládejte nový Issue (vlákno).
+- Pravidla:
+  - Jasně naformulovat otázky.
+  - Snažte se otázky formulovat konkrétně s příkladem. Nedávejte tam celou semestrálku.
+  - Lze použít např. https://jsfiddle.net/ nebo https://codepen.io/ pro sdílení kódu, nebo naformátovat přímo v textu Issue (zabalit do 3x zpětných apostrofů).
+  - V případě, že jste s odpovědí spokojeni, Issue uzavřete.
