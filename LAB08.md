@@ -53,7 +53,7 @@ console.log('Ahoj světe');
 
 ![image](https://user-images.githubusercontent.com/20724910/67956758-e7240400-fbf4-11e9-8ed7-98e4c2e4bd48.png)
 
-![image](https://user-images.githubusercontent.com/20724910/68407919-af810300-0184-11ea-9f01-96d329f8a3f2.png)
+![image](https://user-images.githubusercontent.com/20724910/98307503-2cc49b00-1fc6-11eb-844e-fdf1b2c10fd4.png)
 
 ![image](https://user-images.githubusercontent.com/20724910/67991249-d7c6aa00-fc38-11e9-8301-6d7a9c7d4ada.png)
 
