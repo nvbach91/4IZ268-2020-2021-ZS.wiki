@@ -87,13 +87,17 @@ body {
 
 ## HTML `<link>` a `<meta>`
 ```html
-<meta charset="utf-8" />
-<meta name="description" content="popisek stránek..." />
-<meta name="author" content="autor stránek" />
-<meta name="keywords" content="meta, klíčová slova, ..." />
-<link rel="canonical" href="https://abc.com/xyz" />
+<meta charset="UTF-8">
+<meta name="description" content="popisek stránek...">
+<meta name="author" content="autor stránky">
+<meta name="keywords" content="klíčová slova, ...">
+<link rel="canonical" href="https://abc.com/xyz">
 <link rel="stylesheet" href="./css/main.css">
-<link rel="icon" href="./img/favicon.ico">
+
+<link rel="icon" type="image/png" sizes="180x180" href="./img/favicon-180x180.png">
+<link rel="icon" type="image/png" sizes="96x96" href="./img/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="./img/favicon-16x16.png">
 ```
 ## Multimédia - obrázky, ikony, web fonty, audio
 - Obrázky JPEG, PNG, ICO, SVG
@@ -110,7 +114,7 @@ body {
   - Výběr fontů musí být vhodný pro typ obsahu - dbejte na čitelnost a výraznost
 - Audio - MP3 / WAV, Video - MP4 / OGG
   - Zabírají velkou přenosovou kapacitu - je dobré je hostovat mimo web
-  - Ovládání pomocí JavaScriptu
+  - Lze ovládat pomocí JavaScriptu
 ```html
    <audio controls>
        <source src="audio/sound1.mp3" type="audio/mpeg">
