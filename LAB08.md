@@ -87,13 +87,13 @@ console.log('Ahoj světe');
 ## Domácí úkol
 - Vyřešte úlohy, které jsou uvedené v následujícím souboru:
   - https://github.com/nvbach91/4IZ268-2020-2021-ZS/blob/master/www/nguv03/cv08x/homework.js
-- Vypracovaný JS soubor připojte do HTML stránky s nadpisem "JavaScript is awesome!". Tuto stránku společně s JS souborem nahrajte na server eso tak, aby byla dostupná přes odkaz https://eso.vse.cz/~xname/cv08/homework.html + zazipovat a poslat na e-mail včetně tohoto odkazu
-- Termín odevzdání **12.11.2020 23:59:59**
+- Vypracovaný JS soubor připojte do HTML stránky s nadpisem "JavaScript is awesome!". Tuto stránku společně s JS souborem nahrajte na GitHub přes Pull Request - [Návod](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request)
+- Termín odevzdání **19.11.2020 23:59:59**
 
 ## Příště
 - operace nad řetězci (string)
 - dokumentový objekt DOM
-- eventhandlery
+- event handlery
 - browser API, globální objekty a funkce
 - manipulace s elementy v DOM
 - formuláře a jejich prvky
