@@ -13,6 +13,7 @@
 - Konzultace e-mailem
 - Hlavní stránka předmětu viz https://4iz268.github.io
 - Samostudium podle https://github.com/4iz268/cviceni/ + materiály ze cvičení v tomto repozitáři (wiki, zápisky ze cvičení, zadání DÚ)
+- Ukázkové kódy z hodiny najdete v záložce Code > `/www/nguv03/`
 
 ## Požadavky předmětu viz http://4iz268.github.io
 - Hodnocení: max. 100 bodů, min. 60 bodů, standardní bodová škála
