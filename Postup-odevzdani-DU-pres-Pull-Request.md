@@ -31,8 +31,8 @@
 - Sledujte průběh opravy a případně zareagujte na podněty vyučujícího
 
 ## Pokračování ve vývoji a odevzdání dalších verzí nebo oprav
-- Další změny v úkolu odevzdáte stejným způsobem, ale už si nebudete vytvářet novou branch a budete nahrávat nové verze práce přímo do Vámi vytvořené branch, dokud nebude Pull Request uzavřen. 
-- **Postup**: Na domovské stránce repozitáře si **vyberete svou branch**, kterou jste vytvořili pro odezvdání tohoto úkolu a nahrajete si novou verzi práce kliknutím na `Add file > Upload files` a nahráním celé složky `www`
+- Další změny v úkolu proveďte v původních souborech a odevzdáte ještě jednou stejným způsobem (ale už si nebudete vytvářet novou branch a budete nahrávat nové verze práce přímo do Vámi vytvořené branch, dokud nebude Pull Request uzavřen). 
+- **Postup**: Na domovské stránce repozitáře si **vyberete tu svoji branch**, kterou jste vytvořili pro odezvdání tohoto úkolu a nahrajete si novou verzi práce kliknutím na `Add file > Upload files` a nahráním celé složky `www`
 
 ![image](https://user-images.githubusercontent.com/44003338/98404711-600d3580-206b-11eb-8c3e-04c922401a85.png)
 
