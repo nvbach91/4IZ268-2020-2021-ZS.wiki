@@ -12,7 +12,11 @@
 ## Oprava DÚ
 - nezapomeňte na fallback font
 - pozor na rozměry obrázků
-- veškerý kód naformátovat!!!
+- veškerý kód naformátovat!
+- opět nevalidní HTML!
+- kaspersky-labs?
+- `<img width="POUZE_CISLO" src="..." alt="...">`
+- použít vhodný font!
 
 
 ## Práce s více stránkami v rámci jednoho webu
