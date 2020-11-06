@@ -5,8 +5,15 @@
 - Relativní odkazy [LAB03](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/LAB03)
 - CSS pro tisk [LAB05](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/LAB05)
 - Favicon [LAB06](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/LAB06)
+- Optimalizace obrázkových zdrojů
 - Práce s více stránkami v rámci jednoho webu (stejný header, stejný footer, navigace, mění se pouze obsah)
 - Konzultace SP1
+
+## Oprava DÚ
+- nezapomeňte na fallback font
+- pozor na rozměry obrázků
+- veškerý kód naformátovat!!!
+
 
 ## Práce s více stránkami v rámci jednoho webu
 - Vytvořte domovskou stránku `index.html` s záhlavím a zápatím a nastylujte je
