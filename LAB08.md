@@ -4,7 +4,7 @@
 - JavaScript - úvod
 - JavaScript - jak ho použít
 - Základy programování v JS
-- Domácí úkol
+- Domácí úkol, způsob odevzdání kódu
 
 ## JavaScript - úvod
 - programovací jazyk, který může být spuštěn přímo v browseru
