@@ -67,12 +67,12 @@ console.log('Ahoj světe');
 - Práce na cvičení: 
   - vytvořte soubor `main.js` a nalinkujte ho na stránku `index.html`
   - vyzkoušejte si deklaraci všech zmíněných datových typů společně s vytvořením proměnných
-  - pro kontrolu datového typu vypište na konzoli hodnoty všech deklarovaných proměnných včetně názvů jejich typů
-  - vytvořte si funkci, která dokáže vynásobit 3 čísla `a`, `b`, a `c` a vrátit výsledek
+  - pro kontrolu datového typu vypište na konzoli hodnoty všech deklarovaných proměnných včetně názvů jejich typů (pomocí `typeof`)
+  - vytvořte si funkci, která dokáže vynásobit 3 čísla `a`, `b`, a `c` (pokud to jde) a vrátit výsledek
   - sepište si sezam alespoň 5 ovocí, zvířat nebo měst, a uložte je do pole pod odpovídající proměnnou
-  - vytvořte si objekt s informacemi o nějakém prodejním artiklu (kniha, auto, mobil, rohlík, ...), tj. bude obsahovat následující údaje: název, cena, měna, hmotnost, jednotka, počet skladem, dostupnost, ...
+  - vytvořte si objekt s informacemi o nějakém prodejním artiklu (kniha, auto, mobil, rohlík, ...), tj. bude obsahovat např. následující údaje: název, cena, měna, hmotnost, měrná jednotka, počet skladem, dostupnost, ...
   - vypište na konzoli výsledek porovnávání dvou číselných hodnot, zda jsou si rovny, nebo jedna je menší/větší než druhá
-  - vypište na konzili výsledek porovnávání dvou retězcových hodnot
+  - vypište na konzoli výsledek porovnávání dvou retězcových hodnot
   - vytvořte funkci, která dokáže vypsat na konzoli smysluplnou oznamovací větu o Vašem jménu, věku, kde a co studujete, přičemž Tyto informace budou předány do parametru této funkce v podobě objektu
 
 ![image](https://user-images.githubusercontent.com/20724910/67957377-c7d9a680-fbf5-11e9-8f7c-7c88bf1dddde.png)
@@ -81,13 +81,13 @@ console.log('Ahoj světe');
 
 - Práce na cvičení:
   - vytvořte funkci, která vypíše kategorii věku člověka podle zadaného věku v argumentu funkce. https://www.statcan.gc.ca/eng/concepts/definitions/age2
-  - vytvořte funkci, která dokáže vypsat na konzoli pod sebou všechny položky pole, které dostane na argumentu
-  - vytvořte funkci, která dokáže odebrat první a poslední prvek z pole, a toto změněné pole vrátí
+  - vytvořte funkci, která vypíše na konzoli pod sebou všechny položky pole, které dostane na argumentu
+  - vytvořte funkci, která odebere první a poslední prvek z pole, a toto změněné pole vrátí
 
 ## Domácí úkol
 - Vyřešte úlohy, které jsou uvedené v následujícím souboru:
   - https://github.com/nvbach91/4IZ268-2020-2021-ZS/blob/master/www/nguv03/cv08x/homework.js
-- Vypracovaný JS soubor připojte do HTML stránky s nadpisem "JavaScript is awesome!". Tuto stránku společně s JS souborem nahrajte na GitHub přes Pull Request - [Návod](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request)
+- Vypracovaný JS soubor připojte do HTML stránky s nadpisem "JavaScript is awesome!". Tuto stránku společně s JS souborem nahrajte na server eso a na GitHub přes Pull Request - [Návod](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request)
 - Termín odevzdání **19.11.2020 23:59:59**
 
 ## Příště
