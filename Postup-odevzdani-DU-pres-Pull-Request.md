@@ -22,7 +22,8 @@
 - V dalším kroku si prohlídněte nahrané soubory
 - Potom klikněte na `Create pull request`
 
-![image](https://user-images.githubusercontent.com/44003338/98405837-42d96680-206d-11eb-99dc-e630fd6e9fbe.png)
+![image](https://user-images.githubusercontent.com/20724910/98669187-51679c80-2351-11eb-9876-a772bee4bee7.png)
+
 
 - Poté bude práce řádně odevzdána. Student bude oznámen ohledně opravy v rámci Pull Requestu
 
