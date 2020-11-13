@@ -7,7 +7,7 @@
 - Domácí úkol, způsob odevzdání kódu
 
 ## JavaScript - úvod
-- programovací jazyk, který může být spuštěn přímo v browseru
+- programovací jazyk, který může být spuštěn přímo v browseru (tip: také na serveru)
 - dynamicky typovaný = typ proměnné se může měnit a vyhodnocuje se za běhu (protiklad je staticky typovaný jazyk, např. Java)
 - 100% podpora v moderních prohlížečích
 - pomocí JS lze:
@@ -18,6 +18,12 @@
 - compatibility table: https://kangax.github.io/compat-table/es6/
 - ECMAScript 6 features: http://es6-features.org/
 - JavaScript není Java. Nenechte se zmást tím názvem. Většina syntaxí a konvence psaní kódu není stejná. 
+- budeme se učit:
+  - syntax, data types, variables
+  - strings, arrays, objects, methods
+  - loops, conditionals, functions
+  - DOM, Events, Form validation
+  - Browser API, AJAX...
 
 ## JavaScript v prohlížeči - jak ho použít
 - v konzoli - hlavně pro manuální testování přes výstupy a ladění chyb
