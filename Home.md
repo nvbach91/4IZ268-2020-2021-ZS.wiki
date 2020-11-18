@@ -18,7 +18,7 @@
 - [Pokyny SP1](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Pokyny-SP1)
 - [Pokyny SP2](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Pokyny-SP2)
 - [Postup pro odevzdávání JavaScriptových DÚ přes Pull Request](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request)
-- [Postup pro drag'n' drop na GitHubu pro SP2](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-dragdrop-na-GitHubu-pro-SP2)
+- [Postup pro drag'n' drop na GitHubu pro SP2](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-odevd%C3%A1n%C3%AD-SP2-na-GitHubu)
 - [Postup v Gitu pro SP2](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-v-Gitu-pro-SP2)
 - [Tutorial jQuery](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Tutorial-jQuery)
 
