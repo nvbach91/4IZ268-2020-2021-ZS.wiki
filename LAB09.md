@@ -17,6 +17,10 @@ function add() {}
 - pokud funkce vrátí true/false, je možné vynechat === true
 - názvy proměnných i funkcí v angličtině a podle doporučené konvence
 - kontrola číselných argumentů isNaN, typeof
+- `if { return ...}` pak netreba `else`
+- `var` nepouzivat, nezapomenout na `let`, `const`
+- přepoužít funkci
+- camelCase vs PascalCase
 
 
 ## Obsah
