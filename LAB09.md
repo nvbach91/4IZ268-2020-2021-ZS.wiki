@@ -78,7 +78,6 @@ function add() {}
 - Termín odevzdání **26.11.2020 23:59:59**
 
 ## Příště
-- Formuláře jejich prvky
+- jQuery
 - JSON, AJAX
 - API služby
-- jQuery
