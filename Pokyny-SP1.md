@@ -7,7 +7,7 @@
   - Veškerý kód (HTML i CSS) musí být formátován a zvalidován před odevzdáním, jinak **minus 10 bodů**
   - ~~Zdrojáky v zipu posílejte na email **nguv03@vse.cz**, do předmětu: **4IZ268 SP1 xname**~~
   - Odkazy ke všem souborům vypište do vyhrazeného vlákna v [Issues (SP1)](https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues)
-  - Pokud máte zájem pracovat na opravách a získat dodatečné body, založte si novou Issue s názvem **xname-sp1** a napište tam odkazy na novou verzi webu + co jste (ne)opravili, případne proč
+  - Pokud máte zájem pracovat na opravách a získat dodatečné body, založte si novou Issue s názvem **xname-sp1** a napište tam odkazy na novou verzi webu + co jste (ne)opravili, případně proč a jiné nejasnosti
   - Hlavní požadavky viz http://4iz268.github.io/zakonceni/stranky/
   - Kritéria hodnocení viz obrázek:
 
