@@ -186,8 +186,10 @@ cv03
 - HTML validator - https://validator.w3.org/
 
 ## Obrázky a jejich optimalizace
-- https://compressjpeg.com
-- https://compresspng.com
+- zmenšování rozměru - např. je nesmyslné používat obrázek 4000x5000 px na obrazovce 1366x786 px
+- bezeztrátová komprese:
+  - https://compressjpeg.com
+  - https://compresspng.com
 
 ## HTML entity
 - pro psaní speciálních znaků v dokumentu
