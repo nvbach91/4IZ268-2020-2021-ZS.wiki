@@ -64,9 +64,9 @@
 
 ## Domácí úkol za 2 body
 - zadání: https://github.com/nvbach91/4IZ268-2020-2021-ZS/tree/master/www/nguv03/cv12x/homework
-- termín odevzdání **17.12.2020 23:59:59**
-- vypracovaný úkol nahrajte na server eso.vse.cz, aby byl dostupný přes odkaz https://eso.vse.cz/~xname/cv12/homework
-- úkol také zazipujte a zašlete na e-mail vyučujícího
+- termín odevzdání **Středa 23.12.2020 23:59:59**
+- vypracovaný úkol nahrajte na server eso.vse.cz, aby byl dostupný přes odkaz https://eso.vse.cz/~xname/cv12/homework, tento odkaz napište do Pull Requestu
+- kód odevzdejte přes Pull Request - [návod](https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-odevzdani-DU-pres-Pull-Request)
 
 ## HTML5 Browser API
 - https://github.com/4iz268/cviceni/tree/master/12-api/
