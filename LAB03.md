@@ -86,13 +86,14 @@ Jak psát webové stránky pomocí HTML5
 ## Kontrola chyb při psaní HTML
 - https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Automatick%C3%A1-kontrola-chyb-p%C5%99i-psan%C3%AD-HTML-ve-VSCode
 
-## Jak na hezčí odkazy (bez přípony .html)
-- Vytvoříme složku (s požadovaným názvem stránky) a do ní dáme soubor `index.html` - všude!
+## Jak na hezčí odkazy (clean URL - bez přípony .html)
+- Vytvoříme složku (s požadovaným názvem stránky - bez diakritiky) a do ní dáme soubor `index.html` - všude!
 
 ## Navigace v souborovém systému vs. navigace ve stromové struktuře webu
 - Relativní cesty vs. absolutní cesty
 - v obou případech jde o stromovou strukturu 
 - je potřeba dbát na kontext, tj. to že vám funguje lokálně neznamená, že bude fungovat i na serveru
+- proto je nejbezpečnější používat relativní odkazy - tím zajistíme funkčnost webu na jakémkoliv serveru
 - tvorba cest k souborům a složkám
   - `.` znamená aktuální adresář
   - `..` znamená adresář nad aktuálním adresářem
