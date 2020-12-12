@@ -5,15 +5,18 @@
 
 ## Postup
 - Vytvořte si strukturu složek `./www/<XNAME>/sp2` a zdrojové kódy projektu mějte ve složce `sp2`
-- složku sp2 budete nahrávat na server eso.vse.cz, složku `www` budete nahrávat do Pull Requestu
+  - složku `sp2` budete nahrávat na server `eso.vse.cz`, tak aby Vaše práce byla dostupná jako http://eso.vse.cz/~xname/sp2, složku `www` budete nahrávat do Pull Requestu
+  - před nahráním se ujistěte, že máte komprimované a zmenšené obrázky, pokud je v projektu používáte
+  - v projektu nepoužívejte stažené knihovny, pouze knihovny přes odkaz z CDN
+  - pokud používáte frameworky jako React, Angular, tak je potřeba odevzdat zdrojové kódy, ne build
 - Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2020-2021-ZS
 - Klikněte na `Upload files`
 - Přetáhněte celou složku `www` na nahrávací plochu
 - Ověřte si, že se nahrály všechy potřebné soubory
 - Do `Commit change message` doplňte `<XNAME>-sp2`
-- Do description doplňte odkaz na Vaši aplikaci (eso)
-- Vyberte si možnost `Create a new branch for this commit and start a pull request`
-- Do názvu branche napište `student-<XNAME>`
+- Do description doplňte odkaz na Vaši aplikaci (na serveru eso)
+- Vyberte možnost `Create a new branch for this commit and start a pull request`
+- Do názvu branch napište `<XNAME>-sp2`
 
 ![image](https://user-images.githubusercontent.com/20724910/69884079-16eb2800-12d7-11ea-96ea-bb562f7eedc8.png)
 
@@ -31,7 +34,7 @@
 - Sledujte průběh opravy a případně zareagujte na podněty vyučujícího
 
 ## Pokračování ve vývoji a odevzdání dalších verzí nebo oprav
-- Další změny ve Vašem projektu je potřeba odevzdat stejným způsobem, ale už si nebudete vytvářet nové branche (za začátku) a budete nahrávat nové verze práce přímo do Vámi vytvořené branche. 
+- Další změny ve Vašem projektu je potřeba odevzdat stejným způsobem, ale už si nebudete vytvářet nové branche (na začátku), a budete nahrávat nové verze práce přímo do Vámi vytvořené branche. 
 - **Postup**: Na domovské stránce repozitáře si vyberete svou branch a nahrajete si novou verzi práce kliknutím na `Upload files`
 
 ![image](https://user-images.githubusercontent.com/20724910/69884416-9cbba300-12d8-11ea-8c61-79940c045b34.png)
