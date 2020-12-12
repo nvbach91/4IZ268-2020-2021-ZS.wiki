@@ -5,6 +5,7 @@
 
 ## Postup
 - Vytvořte si strukturu složek `./www/<XNAME>/sp2` a zdrojové kódy projektu mějte ve složce `sp2`
+- složku sp2 budete nahrávat na server eso.vse.cz, složku `www` budete nahrávat do Pull Requestu
 - Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2020-2021-ZS
 - Klikněte na `Upload files`
 - Přetáhněte celou složku `www` na nahrávací plochu
