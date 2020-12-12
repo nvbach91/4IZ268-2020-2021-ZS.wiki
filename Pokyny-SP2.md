@@ -1,5 +1,5 @@
 # Pokyny k odevzdání SP2
-SP2 se odevzdává přímo do tohoto repozitáře buď pomocí příkazů Gitu, nebo pomocí drag'n'drop v rozhraní GitHubu. **Žádný jiný způsob odevzdání prací nebude akceptován**. Budete potřebovat účet na GitHubu a právo k zápisu do tohoto repozitáře. Právo na zápis Vám přidělím po schválení návrhu projektu na **https://forms.gle/RMpD4abHnL2eCSUH7**. V e-mailu poté dostanete odkaz k invite, který musíte akceptovat. V případě nejasností neváhejte se zeptat vyučijícího **[zde](https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues)**.
+SP2 se odevzdává přímo do tohoto repozitáře buď pomocí příkazů Gitu, nebo pomocí drag'n'drop v rozhraní GitHubu. **Žádný jiný způsob odevzdání prací nebude akceptován**. Budete potřebovat účet na GitHubu a právo k zápisu do tohoto repozitáře. Právo na zápis byste už měly mít po přijetí pozvánky do repozitáře. Návrh SP2 se odevzdává přes **https://forms.gle/RMpD4abHnL2eCSUH7**. V případě nejasností neváhejte se zeptat vyučijícího **[zde](https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues)**.
 
 ## Postup pro odevzdání pomocí Gitu
 - **https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-v-Gitu-pro-SP2**
