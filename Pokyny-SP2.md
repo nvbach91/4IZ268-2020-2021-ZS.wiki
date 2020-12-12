@@ -2,19 +2,39 @@
 SP2 se odevzdává přímo do tohoto repozitáře buď pomocí příkazů Gitu, nebo pomocí drag'n'drop v rozhraní GitHubu. **Žádný jiný způsob odevzdání prací nebude akceptován**. Budete potřebovat účet na GitHubu a právo k zápisu do tohoto repozitáře. Právo na zápis byste už měly mít po přijetí pozvánky do repozitáře. Návrh SP2 se odevzdává přes **https://forms.gle/RMpD4abHnL2eCSUH7**. V případě nejasností neváhejte se zeptat vyučijícího **[zde](https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues)**.
 
 ## Postup pro odevzdání pomocí Gitu
-- **https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-v-Gitu-pro-SP2**
+- **https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-odevd%C3%A1n%C3%AD-SP2-p%C5%99es-Git**
 - Doporučeno pokročilějším studentům
 
 ## Postup pro odevzdání pomocí drag'n'drop na GitHubu
-- **https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-dragdrop-na-GitHubu-pro-SP2**
+- **https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-odevd%C3%A1n%C3%AD-SP2-na-GitHubu**
 - Doporučeno méně pokročilým studentům
 
 ## Termín pro odevzdání pilotní verze SP2 na GitHub
-- **18.12.2020 23:59:59**
+- **20.12.2020 23:59:59**
 - tato verze by měla mít hovotou alespoň strukturu souborů a složek a nějaký zárodek kódu
+- další verze se nahrávají přímo do stávajícího Pull Requestu
 - **při nesplnění tohoto požadavku bude stržena značná část bodového hodnocení**
 
 ## Termín pro odevzdání finální verze SP2 na GitHub
 - po odevzdání pilotní verze mají studenti čas k doladění projektu až do 24h před začátkem termínu obhajoby, tj. hotový projekt musíte odevzdat alespoň 1 den před zahájením obhajoby.
 
 > Pozn. Obhajoby projektů budou probíhat ve zkouškovém období. Na konkrétní termíny obhajob se studenti přihlašují skrze studijní informační systém. V případě, že autor projektu při obhajobě nebude schopen adekvátně reagovat na otázky vyučujícího, má vyučující právo dle svého uvážení snížit počet bodů z jednotlivých kategorií až na 0, a to i v případě, že se bude jednat o kvalitní projekt.
+
+## Nejčastější chyby
+- nepoužití sémantických tagů, kde to dává smysl
+- nepoužití angličtiny při psaní kódu
+- neoddělené CSS, JS od HTML (inline CSS, inline JS)
+- aktualizace DOMu v cyklu
+- formátování kódu (HTML, CSS, JS)
+- nekonzistentní používání uvozovek pro string
+- nekonzistentní způsob deklarace promenných a funkcí
+- nevhodné používání zřetězení stringů
+- nevhodné pojmenování proměnných a funkcí
+- opakovaný výběr DOM elementů pomocí selektoru
+- nevalidní HTML (i dynamicky generovaný obsah)
+- nepoužívání Promise nebo async/await pro práci s asynchronním kódem
+- chybí validace uživatelského vstupu (form attributes, trim, regex, ...)
+- používání funkce `alert`
+- 
+
+![img](https://user-images.githubusercontent.com/20724910/72159973-ced32100-33bd-11ea-895d-3acbe92cd831.png)
