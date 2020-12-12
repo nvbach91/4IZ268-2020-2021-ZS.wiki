@@ -20,7 +20,7 @@ SP2 se odevzdává přímo do tohoto repozitáře buď pomocí příkazů Gitu, 
 
 > Pozn. Obhajoby projektů budou probíhat ve zkouškovém období. Na konkrétní termíny obhajob se studenti přihlašují skrze studijní informační systém. V případě, že autor projektu při obhajobě nebude schopen adekvátně reagovat na otázky vyučujícího, má vyučující právo dle svého uvážení snížit počet bodů z jednotlivých kategorií až na 0, a to i v případě, že se bude jednat o kvalitní projekt.
 
-## Nejčastější chyby
+## Časté chyby (navíc k hlavním požadavkům)
 - nepoužití sémantických tagů, kde to dává smysl
 - nepoužití angličtiny při psaní kódu
 - neoddělené CSS, JS od HTML (inline CSS, inline JS)
@@ -28,13 +28,21 @@ SP2 se odevzdává přímo do tohoto repozitáře buď pomocí příkazů Gitu, 
 - formátování kódu (HTML, CSS, JS)
 - nekonzistentní používání uvozovek pro string
 - nekonzistentní způsob deklarace promenných a funkcí
-- nevhodné používání zřetězení stringů
-- nevhodné pojmenování proměnných a funkcí
+- nepoužívání string interpolation, kde to dává smysl
+- nevhodné pojmenování proměnných a funkcí (nevhodný case, nevhodné názvy)
 - opakovaný výběr DOM elementů pomocí selektoru
 - nevalidní HTML (i dynamicky generovaný obsah)
+- nekonzistentní pojmenování CSS tříd a id
 - nepoužívání Promise nebo async/await pro práci s asynchronním kódem
+- stránka aplikace se refreshuje
 - chybí validace uživatelského vstupu (form attributes, trim, regex, ...)
 - používání funkce `alert`
-- 
+- neroztřídění souborů do jejich složek (js, css, img)
+- chybí loader/spinner při načítání dat z serveru
+- znečištění globálního objektu `window` - pro globální proměnné a funkce vytvoříte tzv. `namespace` v podobě jednoho globálního objektu např. `const App = {}` do kterého pak umístíte všechny globální proměnné a funkce, které budete přepoužívat v kódu, viz poslední domácí úkol. Nebo všechen kód pište do jednoho closure 
+```js
+$(document).ready(() => { /*...*/ });
+```
+- atd.
 
 ![img](https://user-images.githubusercontent.com/20724910/72159973-ced32100-33bd-11ea-895d-3acbe92cd831.png)
