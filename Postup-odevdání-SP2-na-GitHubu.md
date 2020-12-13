@@ -10,7 +10,10 @@
   - v projektu nepoužívejte stažené knihovny, pouze knihovny přes odkaz z CDN
   - pokud používáte frameworky jako React, Angular, tak je potřeba odevzdat zdrojové kódy, ne build
 - Zajděte na domovskou stránku tohoto repozitáře https://github.com/nvbach91/4IZ268-2020-2021-ZS
-- Klikněte na `Upload files`
+- Klikněte na `Add files`, `Upload files`
+
+![image](https://user-images.githubusercontent.com/20724910/102024383-01d22180-3d92-11eb-9719-bd2dcb5e687f.png)
+
 - Přetáhněte celou složku `www` na nahrávací plochu
 - Ověřte si, že se nahrály všechy potřebné soubory
 - Do `Commit change message` doplňte `<XNAME>-sp2`
@@ -18,14 +21,12 @@
 - Vyberte možnost `Create a new branch for this commit and start a pull request`
 - Do názvu branch napište `<XNAME>-sp2`
 
+![image](https://user-images.githubusercontent.com/20724910/101986729-fd254480-3c8f-11eb-8260-d72fddac9e91.png)
 
 - Klikněte na `Propose changes`
 - Na další stránce si prohlídněte nahrané soubory
 - V pravém panelu přidejte do `Reviewers` vyučujícího (nvbach91)
 - Dále klikněte na `Create pull request`
-
-![image](https://user-images.githubusercontent.com/20724910/101986729-fd254480-3c8f-11eb-8260-d72fddac9e91.png)
-
 - Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace týkající se SP2 mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull requestu.
 
 ## Průběh opravy 
