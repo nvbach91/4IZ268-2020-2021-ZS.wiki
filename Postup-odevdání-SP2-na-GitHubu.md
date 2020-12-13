@@ -1,4 +1,4 @@
-# Postup pro odevzdání pomocí drag and drop na GitHubu pro SP2
+# Postup pro odevzdání SP2 pomocí drag and drop na GitHubu
 - V návodu se vyskytují placeholdery:
   - `<USERNAME>` nahraďte svým GitHub `username`
   - `<XNAME>` nahraďte svým školním `xname`
