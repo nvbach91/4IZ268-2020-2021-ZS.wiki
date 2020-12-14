@@ -1,5 +1,3 @@
-# Pokyny k odevzdání SP2
-
 ## Zadání
 - https://4iz268.github.io/zakonceni/aplikace/
 
