@@ -1,5 +1,8 @@
 # Pokyny k odevzdání SP2
 
+## Zadání
+- https://4iz268.github.io/zakonceni/aplikace/
+
 ## Návrh SP2
 - Návrh SP2 se odevzdává přes **https://forms.gle/RMpD4abHnL2eCSUH7** do 11.12.2020 23:59:59
 
