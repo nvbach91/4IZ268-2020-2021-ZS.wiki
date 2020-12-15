@@ -193,8 +193,13 @@ items.forEach((item) => {
   books[item.id] = item.title;
 });
 console.log(books); // { "1": "Harry Potter and the Philosopher's stone", "2": "Harry Potter and the Chamber of Secrets" }
+localStorage.setItem('books', JSON.stringify(books));
+
 delete books["1"];
 console.log(books); // { "2": "Harry Potter and the Chamber of Secrets" }
+localStorage.setItem('books', JSON.stringify(books));
+
 delete books["2"];
 console.log(books); // { }
+localStorage.setItem('books', JSON.stringify(books));
 ```
