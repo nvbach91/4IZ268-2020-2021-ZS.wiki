@@ -50,6 +50,7 @@ getSelectionText()
 prompt()
 resizeTo()
 ```
+
 #### Matematické funkce: objekt `Math`
 ```js
 Math.random()
@@ -62,6 +63,7 @@ Math.sin()
 Math.cos()
 Math.tan()
 ```
+
 #### Vytvoření datumu a jeho metody
 ```js
 const now = new Date()
@@ -70,6 +72,7 @@ now.getMonth() + 1
 now.getDate()
 now.toISOString()
 ```
+
 #### Funkce pro časování
 ```js
 const timeoutId = setTimeout(() => {}, 1000)
@@ -77,7 +80,9 @@ clearTimeout(timeoutId)
 const intervalId = setInterval(() => {}, 1000)
 clearInterval(intervalId)
 ```
+
 #### Ovládání historie prohlížeče
+- https://developer.mozilla.org/en-US/docs/Web/API/History_API
 ```js
 history.length                           // the total number of history entries
 history.back()                           // go back once
@@ -86,8 +91,9 @@ history.forward()                        // go forward once
 history.go(5)                            // go forward 5 entries
 history.go(-2)                           // go back 2 entries
 history.pushState(null, null, 'contact') // add a new entry as if you have gone one page further, with no page refresh
-history.replaceState()                   // modify the current entry
+history.replaceState()                   // replaces the current entry
 ```
+
 #### Informace o aktuální adrese prohlížeče
 ```js
 location.hash
@@ -177,16 +183,17 @@ const storedCats = JSON.parse(localStorage.getItem('cats'));
 ```js
 const books = [
   {
-    "id": 0,
+    "id": "0",
     "title": "Harry Potter and the Philosopher's stone"
   },
   {
-    "id": 1,
+    "id": "1",
     "title": "Harry Potter and the Chamber of Secrets"
   }
   ...
 ];
 localStorage.setItem('bookIds', JSON.stringify(books.map((book) => book.id)));
+localStorage.getItem('bookIds'); // ["1", "2"]
 ```
 - pokud budeme chtít mazat jednotlivé záznamy, tak je ukládáme nejlépe do objektu (ale ztratíme tím pořadí záznamů)
 ```js
