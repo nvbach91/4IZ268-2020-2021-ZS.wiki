@@ -186,7 +186,7 @@ const books = [
 ];
 localStorage.setItem('bookIds', JSON.stringify(books.map((book) => book.id)));
 ```
-- pokud budeme chtít mazat jednotlivé, tak ukládáme záznamy nejlépe do objektu, tím ale ztratíme pořadí záznamů
+- pokud budeme chtít mazat jednotlivé záznamy, tak je ukládáme nejlépe do objektu (ale ztratíme tím pořadí záznamů)
 ```js
 const books = {};
 items.forEach((item) => {
