@@ -52,15 +52,15 @@ resizeTo()
 ```
 #### Matematické funkce: objekt `Math`
 ```js
-random()
-ceil()
-floor()
-round()
-sqrt()
-pow()
-sin()
-cos()
-tan()
+Math.random()
+Math.ceil()
+Math.floor()
+Math.round()
+Math.sqrt()
+Math.pow()
+Math.sin()
+Math.cos()
+Math.tan()
 ```
 #### Vytvoření datumu a jeho metody
 ```js
@@ -72,19 +72,21 @@ now.toISOString()
 ```
 #### Funkce pro časování
 ```js
-setTimeout(() => {}, 1000)
+const timeoutId = setTimeout(() => {}, 1000)
 clearTimeout(timeoutId)
-setInterval(() => {}, 1000)
+const intervalId = setInterval(() => {}, 1000)
 clearInterval(intervalId)
 ```
 #### Ovládání historie prohlížeče
 ```js
-history.back()
-history.back()
-history.forward()
-history.go()
-history.pushState()
-history.replaceState()
+history.length                           // the total number of history entries
+history.back()                           // go back once
+history.back()                           // go back once
+history.forward()                        // go forward once
+history.go(5)                            // go forward 5 entries
+history.go(-2)                           // go back 2 entries
+history.pushState(null, null, 'contact') // add a new entry as if you have gone one page further, with no page refresh
+history.replaceState()                   // modify the current entry
 ```
 #### Informace o aktuální adrese prohlížeče
 ```js
