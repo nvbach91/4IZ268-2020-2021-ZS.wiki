@@ -103,7 +103,8 @@ location.replace()
 ```
 #### Appcache - ukládání zdrojů do prohlížeče pro offline práci
 - příklad https://github.com/nvbach91/4IZ268-2020-2021-ZS/tree/master/www/nguv03/cv13x/appcache
-#### Servicrworker
+
+#### Serviceworker
 - místo Appcache se nyní používá Serviceworker https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
 - příklad https://github.com/nvbach91/4IZ268-2020-2021-ZS/tree/master/www/nguv03/cv13x/serviceworker
 
