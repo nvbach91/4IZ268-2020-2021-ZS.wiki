@@ -102,23 +102,11 @@ location.reload()
 location.replace()
 ```
 #### Appcache - ukládání zdrojů do prohlížeče pro offline práci
-```html
-<html manifest="demo.appcache"> 
-```
-```ruby
-# anytime the cache file is changed, the browser will re-cache
-CACHE MANIFEST
-# will cache
-bootstrap.min.css
-https://code.jquery.com/jquery-3.3.1.slim.min.js
+- příklad https://github.com/nvbach91/4IZ268-2020-2021-ZS/tree/master/www/nguv03/cv13x/appcache
+#### Servicrworker
+- místo Appcache se nyní používá Serviceworker https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
+- příklad https://github.com/nvbach91/4IZ268-2020-2021-ZS/tree/master/www/nguv03/cv13x/serviceworker
 
-FALLBACK:
-# fallback for uncached resources (i.e. use a local resource)
-img/hd.jpg img/pikachu.jpg
-
-NETWORK:
-# will not cache
-```
 #### Více událostí https://developer.mozilla.org/en-US/docs/Web/Events
 
 ![image](https://user-images.githubusercontent.com/20724910/70723837-d5f10b80-1cf9-11ea-9a11-354f53eac57b.png)
