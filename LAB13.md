@@ -124,12 +124,13 @@ reader.onload = (e) => {
   console.log(content);
 };
 
-// button onclick
-const file = fileInput.get(0).files[0];
-reader.readAsText(file, encoding);
-reader.readAsDataURL(file);
-reader.readAsBinaryString(file);
-reader.readAsArrayBuffer(file);
+$('#load-button').click(() => {
+  const file = fileInput.get(0).files[0];
+  reader.readAsText(file, encoding);
+  reader.readAsDataURL(file);
+  reader.readAsBinaryString(file);
+  reader.readAsArrayBuffer(file);
+});
 ```
 #### Geolokace
 ```html
@@ -161,8 +162,39 @@ localStorage.removeItem('myCat');
 localStorage.clear();
 
 // localStorage only supports string data
-var cats = ['Tom', 'Garfield', 'Puss', 'Kitty'];
+const cats = ['Tom', 'Infinnity', 'Puss', 'Kitty'];
 localStorage.setItem('cats', JSON.stringify(cats));
-var storedCats = JSON.parse(localStorage.getItem('cats'));
+localStorage.getItem('cats'); // -> "['Tom', 'Infinnity', 'Puss', 'Kitty']"
+const storedCats = JSON.parse(localStorage.getItem('cats'));
 ```
 
+#### Ukládání do localStorage
+- do localStorage ukládáme data v podobě, s jakou budeme pracovat v kódu po extrakci z localStorage
+- neukládáme všechna data ale pouze klíčové informace jako identifikátor, popř. název, a další vlastní data, související data stahujeme znovu z API podle uložených informací
+- Příklad: nechť máme nějaké knižní záznamy a chceme je všechny uložit do localStorage
+```js
+const books = [
+  {
+    "id": 0,
+    "title": "Harry Potter and the Philosopher's stone"
+  },
+  {
+    "id": 1,
+    "title": "Harry Potter and the Chamber of Secrets"
+  }
+  ...
+];
+localStorage.setItem('bookIds', JSON.stringify(books.map((book) => book.id)));
+```
+- pokud budeme chtít mazat jednotlivé, tak ukládáme záznamy nejlépe do objektu, tím ale ztratíme pořadí záznamů
+```js
+const books = {};
+items.forEach((item) => {
+  books[item.id] = item.title;
+});
+console.log(books); // { "1": "Harry Potter and the Philosopher's stone", "2": "Harry Potter and the Chamber of Secrets" }
+delete books["1"];
+console.log(books); // { "2": "Harry Potter and the Chamber of Secrets" }
+delete books["2"];
+console.log(books); // { }
+```
