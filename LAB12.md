@@ -76,3 +76,20 @@
 
 ## Pokyny k odevzdání SP2
 - https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Pokyny-SP2
+
+## Další příklady API
+- https://app.sportdataapi.com/
+- https://developer.spotify.com/documentation/web-api/
+- http://www.omdbapi.com/
+- https://openweathermap.org
+- https://newsapi.org/docs
+- https://restdb.io/docs/quick-start#restdb
+- https://spoonacular.com/food-api/docs
+- https://www.thecocktaildb.com
+- https://api.rawg.io/docs/ 
+- https://developers.giphy.com/docs/api
+- https://thedogapi.com/
+- https://developers.google.com/youtube/
+- https://developer.twitter.com/en/docs/twitter-api
+- https://api.instagram.com
+
