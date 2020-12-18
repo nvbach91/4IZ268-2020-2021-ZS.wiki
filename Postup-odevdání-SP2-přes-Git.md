@@ -1,4 +1,3 @@
-# Postup pro odevzdání pomocí Gitu v CMD pro SP2
 - Tento postup předpokládá použití příkazového řádku
 - V návodu se vyskytují placeholdery:
   - `<USERNAME>` nahraďte svým GitHub `username`
