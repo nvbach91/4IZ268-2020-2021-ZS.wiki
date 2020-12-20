@@ -43,6 +43,8 @@
 - nekonzistentní pojmenování CSS tříd a id
 - nepoužívání Promise nebo async/await pro práci s asynchronním kódem
 - stránka aplikace se refreshuje
+- aplikace nepoužívá AJAX pro asynchronní stahování dat z externí API
+- aplikace nepoužívá žádnou Browser API funkcionalitu (localStorage, geolocation, camera, atd...)
 - chybí validace uživatelského vstupu (form attributes, trim, regex, ...)
 - používání funkce `alert`
 - neroztřídění souborů do jejich složek (js, css, img)
