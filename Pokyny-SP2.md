@@ -4,9 +4,10 @@
 ## Návrh SP2
 - Návrh SP2 se odevzdává přes **https://forms.gle/RMpD4abHnL2eCSUH7** do 11.12.2020 23:59:59
 - Návrh ukládejte i u sebe v PC pro případ, že se neodešle správně.
+- Návrh musí být schválený před zahájením prací s SP2, stav schválení najdete v sekci Issues.
 
 ## Způsob odevzdání
-- SP2 se odevzdává přímo do tohoto repozitáře buď pomocí příkazů Gitu, nebo pomocí drag'n'drop v rozhraní GitHubu. **Žádný jiný způsob odevzdání prací nebude akceptován**. O právo na zápis do repozitáře požádejte vyučujícího, pokud ho ještě nemáte. V případě nejasností neváhejte se zeptat vyučijícího **[zde](https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues)**.
+- SP2 se odevzdává přímo do tohoto repozitáře buď pomocí příkazů Gitu, nebo pomocí drag'n'drop v rozhraní GitHubu. **Žádný jiný způsob odevzdání prací nebude akceptován**. Právo na zápis do repozitáře byste měli mít už od začátku semestru po přijetí pozvánky do repozitáře. V případě nejasností neváhejte se zeptat vyučijícího **[zde](https://github.com/nvbach91/4IZ268-2020-2021-ZS/issues)**.
 
 ## Postup pro odevzdání pomocí Gitu
 - **https://github.com/nvbach91/4IZ268-2020-2021-ZS/wiki/Postup-odevd%C3%A1n%C3%AD-SP2-p%C5%99es-Git**
