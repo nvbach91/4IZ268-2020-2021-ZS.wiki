@@ -134,7 +134,7 @@ reader.onload = (e) => {
 
 $('#load-button').click(() => {
   const file = fileInput.get(0).files[0];
-  reader.readAsText(file, encoding);
+  reader.readAsText(file, 'utf8');
   reader.readAsDataURL(file);
   reader.readAsBinaryString(file);
   reader.readAsArrayBuffer(file);
