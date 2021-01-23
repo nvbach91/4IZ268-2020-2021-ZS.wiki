@@ -56,3 +56,39 @@ $(document).ready(() => { /*...*/ });
 - atd.
 
 ![img](https://user-images.githubusercontent.com/20724910/72159973-ced32100-33bd-11ea-895d-3acbe92cd831.png)
+
+## P.S.: Příklady REST API
+- https://www.themoviedb.org/
+- https://developers.pipedrive.com/
+- http://www.omdbapi.com/
+- https://www.mediawiki.org/wiki/Wikimedia_REST_API
+- https://en.wikipedia.org/api/rest_v1/
+- https://docs.opendota.com/
+- https://restdb.io/docs/javascript-api
+- https://docs.thedogapi.com/
+- https://verify-email.org/
+- https://www.thecocktaildb.com/
+- https://openweathermap.org/api
+- https://sportdataapi.com/football-soccer-api/
+- https://kitsu.io/
+- https://newsapi.org/docs
+- https://spoonacular.com/food-api/docs
+- https://skyscanner.github.io/slate/#api-documentation
+- https://developer.spotify.com/documentation/web-api/
+- https://developers.facebook.com/docs/graph-api/
+- https://developers.google.com/sheets/api/guides/concepts
+- https://developers.google.com/calendar/overview
+- https://developers.facebook.com/docs/instagram-api/
+- https://developers.google.com/places/web-service/overview
+- https://developers.google.com/books/docs/v1/getting_started
+- https://www.programmableweb.com/api/cocktails-rest-api-v1
+- https://api.rawg.io/docs/
+- https://docs.kiwi.com/
+- https://developers.google.com/youtube/v3
+- https://developers.giphy.com/docs/api
+- http://open-notify.org/
+- https://svatky.adresa.info/
+- https://free.currencyconverterapi.com/
+- https://developer.edamam.com/edamam-docs-recipe-api
+- https://developer.twitter.com/en/docs/twitter-api
+- https://developers.google.com/gmail/api/
