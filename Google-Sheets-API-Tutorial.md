@@ -46,7 +46,7 @@ The following app will allow users to authenticate to your Google API project an
 
 
 - Source code:
-  - https://github.com/nvbach91/4IZ268-2020-2021-ZS/tree/master/www/nguv03/google-sheets/
+  - https://github.com/nvbach91/4IZ268-2019-2020-ZS/tree/master/www/nguv03/google-sheets/
 
 - How to run:
   - Download the folder and open it in VS Code
