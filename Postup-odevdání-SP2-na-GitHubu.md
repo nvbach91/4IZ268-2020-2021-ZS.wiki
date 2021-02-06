@@ -23,13 +23,15 @@
 - Vyberte možnost `Create a new branch for this commit and start a pull request`
 - Do názvu branch napište `XNAME-sp2`
 
-![image](https://user-images.githubusercontent.com/20724910/101986729-fd254480-3c8f-11eb-8260-d72fddac9e91.png)
+![image](https://user-images.githubusercontent.com/20724910/107120272-f9c3c900-688c-11eb-8081-668e7680206e.png)
 
 - Klikněte na `Propose changes`
 - Na další stránce si prohlídněte nahrané soubory - u
 - V pravém panelu přidejte do `Reviewers` vyučujícího (nvbach91)
 - Dále klikněte na `Create pull request`
-- Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. Veškeré komunikace týkající se SP2 mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull Requestu - žádné emaily nepište.
+- Zkontrolujte svůj Pull Request XNAME-sp2
+- Poté bude práce řádně odevzdána a již nemusíte vyučujícího oznamovat. 
+- Veškeré komunikace týkající se SP2 mezi vyučujícím a studentem budou probíhat v rámci tohoto Pull Requestu - žádné emaily nepište.
 
 ## Průběh opravy 
 - Vyučující bude psát komentáře přímo do zdrojového kódu v rámci Pull Requestu
