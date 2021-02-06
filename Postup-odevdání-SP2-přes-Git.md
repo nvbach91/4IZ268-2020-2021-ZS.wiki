@@ -1,11 +1,11 @@
-- Tento postup předpokládá použití příkazového řádku
+- Tento postup vyžaduje znalost v použití příkazového řádku
 - V návodu se vyskytují placeholdery:
   - `<USERNAME>` nahraďte svým GitHub `username`
   - `<XNAME>` nahraďte svým školním `xname`
 
 ## Příprava
 - Nainstalujte si Git ve svém PC - https://git-scm.com/downloads
-- Ujistěte si, že příkaz `git` je připraven k použití v příkazovém řádcu
+- Ujistěte si, že příkaz `git` je připraven k použití v příkazovém řádku
 - Naklonujte si tento repozitář k sobě v CMD pomocí příkazu
   - `git clone https://<USERNAME>@github.com/nvbach91/4IZ268-2020-2021-ZS.git` 
 - Vytvořte si svou branch s názvem `student-<XNAME>` pomocí příkazu
