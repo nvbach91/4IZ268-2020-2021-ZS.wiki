@@ -165,18 +165,26 @@ elem.attr('title', elem.text()).css({ color: 'red' }).fadeOut();
 - APPEND ONCE
 ```js
 // Dynamically building an unordered list from an array
-const names = ['Greg', 'Peter', 'Kyle', 'Danny', 'Mark'];
-const peopleList = $("ul.people");
-let peopleItems = '';
-names.forEach((name, index) => {
-  peopleItems += `<li id="${index}">${value}</li>`;
+const students = [{name: 'Greg', id: 1}, {name: 'Peter', id: 2}, {name: 'Kyle', id: 3}, {name: 'Danny', id: 4}, {name: 'Mark', id: 5}];
+// select the container
+const studentList = $("ul#student-list");
+// create a temporary array for the elements
+const studentElements = [];
+// populate the temporary array with elements
+students.forEach((student) => {
+  const studentElement = $(`<li data-id="${student.id}">${student.name}</li>`);
+  studentElement.click(() => {
+    console.log(`You clicked ${student.id}, id: ${student.name}`);
+  });
+  studentElements.push(studentElement);
 });
-peopleList .append(peopleItems);
+studentList.empty();
+studentList.append(studentElements);
 ```
 - EVENT DELEGATION
 ```js
-var list = $('#list');
-list.on('mouseenter', 'li', function (){
+const list = $('#list');
+list.on('mouseenter', 'li', function () {
   $(this).text('Click me!');
 });
 list.on('click', 'li', function () {
@@ -185,21 +193,22 @@ list.on('click', 'li', function () {
 ```
 - AJAX wrappers nad promises
 ```js
-const createPerson = (person) => {
+const createStudent = (studentData) => {
   return $.ajax({
-    url: '/api/v1/person',
+    url: '/api/v1/student',
     type: 'POST',
-    data: person,
+    data: studentData,
   });
 };
-const profileForm = $('#profile-form');
-profileForm.submit((e) => {
+const studentForm = $('#student-form');
+// create a new student in the API via a POST request and show the new student
+studentForm.submit((e) => {
   e.preventDefault();
-  // retriebe all form data based on attribute "name"
-  const person = profileForm.serialize();
-  createPerson(person).done((data) => {
+  // retrieve all form data, e.g.: { name: 'Dave' }
+  const studentData = studentForm.serialize();
+  createStudent(studentData).done((resp) => {
     // Updates the UI based the ajax result
-    peopleList.append(`<li>${data.name}</li>`); 
+    studentList.append(`<li>${resp.name}</li>`); 
   });
 });
 ```
